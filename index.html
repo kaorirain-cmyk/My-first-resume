@@ -1,0 +1,194 @@
+<!doctype html>
+
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5eefe">
+  <title>رزومه‌ من | مهدیس قنبری </title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+
+@font-face {
+font-family: 'Vazirmatn';
+src: url('./fonts/Vazirmatn.woff2') format('woff2');
+font-weight: 100 900;
+font-display: swap;
+}body {
+font-family: 'Vazirmatn', Tahoma, sans-serif;
+}
+    :root {--ink: #403653;
+      --muted: #82768f;
+      --lavender: #c9b4f4;
+      --pink: #f5c8df;
+      --mint: #c6eee2;
+      --glass: rgba(255,255,255,.52);
+      --line: rgba(255,255,255,.78);
+      --shadow: 0 18px 55px rgba(100,75,130,.13);
+      --radius: 28px;}
+    * {box-sizing: border-box;}
+    html {scroll-behavior: smooth;}
+    body {margin: 0; min-height: 100vh; color: var(--ink);
+      font-family: "Vazirmatn", Tahoma, sans-serif;
+      background:
+        radial-gradient(circle at 12% 12%, rgba(245,200,223,.75), transparent 28rem),
+        radial-gradient(circle at 88% 18%, rgba(198,238,226,.8), transparent 30rem),
+        radial-gradient(circle at 55% 90%, rgba(201,180,244,.65), transparent 34rem),
+        linear-gradient(135deg,#fbf8ff 0%,#f3f0ff 48%,#fdf6fa 100%);
+      background-attachment: fixed;}
+    a {color: inherit; text-decoration: none;}
+    .wrap {width: min(1080px, calc(100% - 32px)); margin: 0 auto;}
+    .topbar {display:flex; align-items:center; justify-content:space-between; gap:18px; padding:24px 0; }
+    .brand {font-weight:800; letter-spacing:-.5px;}
+    .brand span {color:#a88bdc;}
+    nav {display:flex; flex-wrap:wrap; gap:8px;}
+    nav a, .pill {padding:9px 14px; border:1px solid rgba(255,255,255,.75);
+      border-radius:999px; background:rgba(255,255,255,.38);
+      backdrop-filter:blur(14px); font-size:.88rem; color:var(--muted);}
+    nav a:hover {background:white; color:var(--ink);}
+    .glass {background:var(--glass); border:1px solid var(--line);
+      box-shadow:var(--shadow); backdrop-filter:blur(22px);
+      -webkit-backdrop-filter:blur(22px); border-radius:var(--radius);}
+    .hero {display:grid; grid-template-columns:1.35fr .65fr; gap:22px; align-items:stretch; padding:28px 0 22px;}
+    .intro {padding:clamp(26px,5vw,52px); position:relative; overflow:hidden; }
+    .eyebrow {color:#9478c7; font-weight:700; font-size:.9rem; }
+    h1 {font-size:clamp(2.2rem,6vw,4.4rem); line-height:1.22; margin:12px 0 10px; letter-spacing:-2px;}
+    h1 em {font-style:normal; color:#a184d6;}
+    .role {color:#796c88; font-size:1.1rem; margin:0 0 20px;}
+    .bio {max-width:620px; line-height:2.1; color:#71677e;}
+    .actions {display:flex; gap:10px; flex-wrap:wrap; margin-top:26px;}
+    .btn {display:inline-flex; align-items:center; justify-content:center; padding:12px 19px; border-radius:999px; font-weight:700; font-size:.92rem; transition:.2s;}
+    .btn.primary {color:white; background:linear-gradient(120deg,#a98cde,#d8a8ca); box-shadow:0 9px 24px rgba(169,140,222,.3);}
+    .btn.soft {background:rgba(255,255,255,.65); border:1px solid white;}
+    .btn:hover {transform:translateY(-2px);}
+    .profile {padding:24px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;}
+    .avatar {width:168px; aspect-ratio:1; border-radius:50%; display:grid; place-items:center;
+      background:linear-gradient(145deg,#f8d7e8,#d9cdf8 55%,#c9eee4);
+      border:8px solid rgba(255,255,255,.72); box-shadow:0 12px 35px rgba(116,91,147,.18);
+      font-size:4rem; margin-bottom:18px;}
+    .profile h2 {margin:0 0 4px; font-size:1.25rem;}
+    .profile p {color:var(--muted); margin:0; font-size:.9rem;}
+    .socials {display:flex; gap:9px; margin-top:18px; flex-wrap:wrap; justify-content:center; }
+    .socials a {width:38px; height:38px; display:grid; place-items:center; border-radius:50%; background:rgba(255,255,255,.7); border:1px solid white; font-size:.82rem;}
+    .section {padding:16px 0;}
+    .section-head {display:flex; align-items:end; justify-content:space-between; gap:12px; margin:10px 4px 16px;}
+    .section-head h2 {margin:0; font-size:1.55rem;}
+    .section-head p {margin:0; color:var(--muted); font-size:.88rem;}
+    .grid {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px;}
+    .card {padding:24px;}
+    .card h3 {margin:0 0 7px; font-size:1.08rem;}
+    .meta {color:#a087c7; font-size:.84rem; font-weight:700;}
+    .card p, .card li {color:#746a80; line-height:1.95; font-size:.94rem;}
+    .card p {margin:10px 0 0;}
+    .timeline {display:grid; gap:14px;}
+    .timeline-item {padding:20px 22px; border-right:3px solid #c9b4f4;}
+    .timeline-item h3 { margin:0; }
+    .timeline-item .meta {margin-top:3px;}
+    .timeline-item p {margin:8px 0 0; color:#746a80; line-height:1.9;}
+    .chips {display:flex; flex-wrap:wrap; gap:9px; margin-top:15px;}
+    .chip {background:rgba(255,255,255,.65); border:1px solid white; color:#77668f; border-radius:999px; padding:8px 13px; font-size:.88rem;}
+    .project {min-height:190px; position:relative; overflow:hidden; }
+    .project:after {content:"✦"; position:absolute; left:20px; bottom:4px; font-size:5rem; color:rgba(177,151,218,.18);}
+    .project:nth-child(2):after {content:"♡"; color:rgba(231,163,197,.2);}
+    .project:nth-child(3):after {content:"✿"; color:rgba(130,197,174,.22);}
+    .contact { padding:30px; text-align:center;}
+    .contact h2 { margin:0 0 8px;}
+    .contact p { color:var(--muted); line-height:1.9;}
+    footer { text-align:center; color:#958aa1; padding:30px 0 38px; font-size:.83rem;}
+    .sparkle { position:absolute; color:rgba(255,255,255,.85); font-size:2rem;}
+    .s1 { top:20px; left:28px;} .s2 {bottom:20px; right:28px; font-size:1.2rem;}
+    @media (max-width:760px) {.topbar {align-items:flex-start; flex-direction:column;}
+      .hero {grid-template-columns:1fr}
+      .profile {min-height:270px;}
+      .grid {grid-template-columns:1fr;}
+      .section-head {align-items:flex-start; flex-direction:column;}}
+    @media (prefers-reduced-motion:reduce) {html { scroll-behavior:auto; } *,*:before,*:after { transition:none !important;}}
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="#home">✧ <span>MY</span> PORTFOLIO</a>
+      <nav aria-label="ناوبری اصلی">
+        <a href="#about">درباره من</a><a href="#experience">تجربه‌ها</a><a href="#projects">پروژه‌ها</a><a href="#skills">مهارت‌ها</a><a href="#contact">ارتباط</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="intro glass">
+          <span class="sparkle s1">✧</span><span class="sparkle s2">✦</span>
+          <div class="eyebrow">سلام، خوش اومدی به دنیای من ♡</div>
+          <h1>من <em>مهدیس</em> هستم.</h1>
+          <p class="role">دانشجوی مهندسی کامپیوتر | در مسیر تبدیل شدن به توسعه‌دهنده وب</p>
+          <p class="bio">سلام! من یه دانشجوی مهندسی کامپیوترم که به دنیای تکنولوژی، خلاقیت و ساختن چیزهای جدید علاقه‌ زیادی داره.<br>از تجربه کردن، یاد گرفتن چیزهای تازه و البته کلنجار رفتن با باگ‌هایی که ظاهراً قصد رفتن ندارن، لذت می‌برم! :)<br></p>
+          <div class="actions">
+            <a class="btn primary" href="#contact">با من در ارتباط باش</a>
+            <a class="btn soft" href="Mahresume.pdf" download target="_blank">دانلود رزومه PDF ↓</a>
+          </div>
+        </div>
+
+        <aside class="profile glass">
+          <div class="avatar" aria-label="جایگاه تصویر پروفایل">🌷</div>
+          <h2>مهدیس قنبری</h2>
+          <p>Iran, Tehran · CE Student</p>
+        </aside>
+      </section>
+
+      <section class="section" id="about">
+        <div class="section-head"><h2>کمی درباره‌ من ✿</h2></div>
+        <div class="card glass">
+          <p>من دانشجوی مهندسی کامپیوترم و به دنیای تکنولوژی، طراحی و خلق ایده‌های جدید علاقه دارم.<br>به یادگیری، تجربه کردن و پیدا کردن راه‌های تازه برای حل مسئله علاقه‌مندم. از نظر من، هر پروژه فرصتیه برای ساختن چیزی جدید، یاد گرفتن یک مهارت تازه و کمی بهتر شدن نسبت به قبل.<br>هنوز در ابتدای مسیرم، اما با انگیزه و کنجکاوی دارم مسیرم رو می‌سازم؛ یک ایده و چند خط کد در هر قدم. ✨</p>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="section-head"><h2>تجربه‌ها و تحصیلات ✧</h2><p>از جدیدترین مورد شروع کن</p></div>
+        <div class="timeline">
+          <article class="timeline-item glass">
+            <h3>کارشناسی مهندسی کامپیوتر</h3><div class="meta">1404 · تهران جنوب </div>
+            <p>آشنایی با مبانی برنامه‌نویسی و الگوریتم‌ها<br>تقویت مهارت تفکر منطقی و حل مسئله<br>شروع یادگیری طراحی و توسعه‌ وب<br>تجربه‌ یادگیری مستقل و انجام تمرین‌های عملی</p>
+          </article>
+          <article class="timeline-item glass">
+            <h3>دوره‌ برنامه‌نویسی تحت وب</h3><div class="meta">مجموعه آیولرن</div>
+            <p>در حال گذروندن دوره‌ برنامه‌نویسی تحت وب در آموزشگاه آیولرن هستم و در این مسیر با مفاهیم و مهارت‌های مرتبط با طراحی و توسعه‌ وب آشنا می‌شم.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-head"><h2>پروژه‌های منتخب ♡</h2></div>
+        <div class="grid">
+          <article class="card glass project"><div class="meta">پروژه 01</div><h3>Slow Living</h3><p><a href="./project1.png" target="_blank">مشاهده‌ پروژه ↗</a></p></article>
+          <article class="card glass project"><div class="meta">پروژه 02</div><h3>Login Page</h3><a href="./project2.png" target="_blank">مشاهده‌ پروژه ↗</a></p></article>
+          <article class="card glass project"><div class="meta">پروژه 03</div><h3>Clock</h3><a href="./project3.png">مشاهده‌ پروژه ↗</a></p></article>
+          <article class="card glass project"><div class="meta">پروژه 04</div><h3>Another Login Page</h3><a href="./project4.png">مشاهده‌ پروژه ↗</a></p></article>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-head"><h2>مهارت‌ها و ابزارها ✦</h2></div>
+        <div class="card glass">
+          <h3>مهارت‌های تخصصی</h3><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
+          <h3 style="margin-top:24px">ابزارها </h3><div class="chips"><span class="chip">VS Code</span><span class="chip">Bootstrap</span></div>
+          <h3 style="margin-top:24px">زبان‌های گفتاری</h3><div class="chips"><span class="chip">English — Advanced</span><span class="chip">Turkish — Intermediate</span></div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="contact glass">
+          <div class="eyebrow">بیاید با هم چیزهای قشنگ بسازیم</div>
+          <h2>برای همکاری آماده‌ام ♡</h2>
+          <p>برای فرصت‌های شغلی، همکاری یا گفت‌وگو از راه ایمیل با من در تماس باش.</p>
+          <a class="btn primary" href="mailto:kaoriwhobelongstothestars@gmail.com">kaoriwhobelongstothestars@gmail.com</a>
+        </div>
+      </section>
+    </main>
+    <footer>ساخته‌شده با علاقه و کمی جادو ✧ · © <span id="year"></span> Mahdis</footer>
+  </div>
+</body>
+</html>
